@@ -1,0 +1,11 @@
+{
+  "version": "2.0.3",
+  "notes": "Ajuste de versão",
+  "pub_date": "2026-12-18T00:43:57Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaFJTZXRYYS9ZY3FrUEgxVGxsMjdJYy9OL3NRQ1pLTXpNb1U0bHp2VnRuN3NMRUEyUklReFpybmtlZ2ppVVgxSE9pcXVkOE9UUjNVeHg4bzJGQXRSaXRyRTNYVkJIRlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU0NjMzCWZpbGU6R2VudWluZVphcF8yLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjMKOVRyZjJpZDFQRzJFeCtHU2x3SDl2Y0k5VmpwUkpNMVp3aUtwRkJ6M2V3QlNGOEliNFNPSVppZVFscDVxTS9ZU3BGUXZXL0QwUVE5MW1CUDBya1JmQlE9PQo=",
+      "url": "https://github.com/GustavoM8/genuinezap-releases/releases/download/v2.0.3/GenuineZap_2.0.3_x64-setup.exe"
+    }
+  }
+}
