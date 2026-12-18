@@ -1,11 +1,11 @@
 {
-  "version": "2.0.7",
+  "version": "2.0.8",
   "notes": "Ajuste de versão",
-  "pub_date": "2026-12-18T02:41:14Z",
+  "pub_date": "2026-12-18T03:09:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaFJTZXRYYS9ZY3E5Q1luMlJvWHUxbXplQ2o0c2FUNHRxdTRNK0YxL0lxQU9TMnJGNVlrMVc4eVpzK1M2eVQ3dllBcU1hVmRjNzdOczJiS2doRGpHdXovdE5Ba3VaY1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYxNjY5CWZpbGU6R2VudWluZVphcF8yLjAuN194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjcKbnROdjhRTGNaSFZ3Q0VsTnp4eHMwbFpRNkxHeFVWa3c3WGJkb1NpZ1JlYlh5UU03TGxVWGQ0YU9YWDUxd3I4Z0JyNkJ2amxHNFZnWEV1c1dsZnJFQVE9PQo=",
-      "url": "https://github.com/GustavoM8/genuinezap-releases/releases/download/v2.0.7/GenuineZap_2.0.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaFJTZXRYYS9ZY2l0ZERLNmlZaEc4Mkt1aGNIRDh6a1dxQ01WMVBOVTdyUVJiSHdya0VzeklZbCtabGV5alBXaG1pZmxSU25MNTIybk4yZ3JPcFFjYXVZU3ZIYVFxV0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYzMzU2CWZpbGU6R2VudWluZVphcF8yLjAuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjgKMHc3Z3Bwb2RzdWh0UC85MGNSQktCc2pwTUo1OCtIemYyOXp5MGYyS1AzUjZuRDB0b1JjcVhkSG9vK0F1QVlrbVVRRjQ1SHdHWk5JZDdROHU1a21FREE9PQo=",
+      "url": "https://github.com/GustavoM8/genuinezap-releases/releases/download/v2.0.8/GenuineZap_2.0.8_x64-setup.exe"
     }
   }
 }
