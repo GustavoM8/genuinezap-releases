@@ -1,0 +1,11 @@
+{
+  "version": "2.0.6",
+  "notes": "Ajuste de versao de att",
+  "pub_date": "2026-12-18T02:07:41Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaFJTZXRYYS9ZY3JyN0s4Z0FVSURYajNIVkRvaHNyTHQ4KzNRTG0xeFRkRW8xZ3ptQ2lYRXA2dEwyVnArbGNuUklhd2J4QnJHV0sxSEI5SWtyVCtQa1ZsdmhJajE0WEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU5NjU2CWZpbGU6R2VudWluZVphcF8yLjAuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjYKTHNGdUxPb1VKbit5SXQ5VFRhN3BvTnFHWDRobTE0YkpxdFBqeVI3bUtyUncra3lDN09JK0JuaXZVeTlrMG00Mm1BU2Y3SklZcTV3NmNrUCs1N2FKRGc9PQo=",
+      "url": "https://github.com/GustavoM8/genuinezap-releases/releases/download/v2.0.6/GenuineZap_2.0.6_x64-setup.exe"
+    }
+  }
+}
